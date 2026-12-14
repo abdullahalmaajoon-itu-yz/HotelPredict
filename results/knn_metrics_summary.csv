@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,F1_Score,ROC_AUC,CV_Fit_Time_Sec,Test_Inference_Time_Sec
+"k-NN (k=11, weights=distance, metric=euclidean)",0.8582,0.8242,0.7845,0.8039,0.9294,1.1753,45.4616
