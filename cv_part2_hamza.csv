@@ -1,0 +1,2 @@
+Model,Accuracy,Recall,F1,ROC_AUC
+Karar Agaci (Decision Tree),0.8523 ± 0.0036,0.7821 ± 0.0073,0.7969 ± 0.0052,0.9113 ± 0.0030
